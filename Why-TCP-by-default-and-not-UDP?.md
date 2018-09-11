@@ -25,7 +25,7 @@ But wait, let's go back a bit further. Minecraft was written in Java, which is o
 That discussion sounds oddly familiar. Speed vs. ease of use, just like UDP vs. TCP.
 
 ### Why?
-Okay so, why did Notch choose Java instead of C++ and TCP instead of UDP, given that they are both so much slower than their counter parts?
+Okay so, why did Notch chose Java instead of C++ and TCP instead of UDP, given that they are both so much slower than their counter parts?
 
 Well, obviously because Notch is an idiot and knows nothing about game development.
 
