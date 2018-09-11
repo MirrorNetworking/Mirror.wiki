@@ -8,7 +8,7 @@ First of all, a quick word about the major differences between UDP and TCP.
 * UDP has lower latency and is unreliable by default and hard to use correctly
 * TCP has higher latency and is reliable by default and easy to use
 
-Now instead of having yet another technical UDP vs. TCP discussion, let's take a look at a real world example to see why chose TCP over UDP.
+Now instead of having yet another technical UDP vs. TCP discussion, let's take a look at a real world example to see why we chose TCP over UDP.
 
 ### That Game again
 Back in 2011, some guy named Markus Persson (aka Notch) created arguably the biggest multiplayer game of all time. The game is called Minecraft.
