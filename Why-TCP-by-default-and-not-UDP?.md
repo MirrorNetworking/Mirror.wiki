@@ -60,6 +60,8 @@ If a monster didn't spawn on a client, we wouldn't know what caused it.
 
 After 3 years in UDP hell, we realized what Notch had realized a long time ago: if we ever wanted to finish our games, we would need a networking layer that just works.
 
-That's why we made Telepathy and Mirror.
+That's why we made Telepathy and Mirror. Life is short. We just need the damn thing to work.
 
-Life is short and we need the damn thing to work.
+If you still want UDP, feel free to use it. But be ready to spend a lot of your time dealing with UDP.
+
+And if you think that you can add a reliable layer on top of UDP, then be prepared to write a whole lot of code.
