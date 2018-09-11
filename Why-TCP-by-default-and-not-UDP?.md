@@ -46,7 +46,7 @@ And it worked. What good would it be if Minecraft ran at twice the framerate and
 
 ### Summary
 Back in 2015 when we started uMMORPG and Cubica, we originally used Unity's built in Networking system aka UNET.
-UNET used UDP and avoided garbage collection by all costs.
+UNET used UDP and avoided garbage collection at all costs.
 
 What sounds good in theory, was terrible in practice. We spent about half our work hours from 2015 to 2018 dealing with UNET bugs. There was packet loss. Highly complex code due to GC avoidance. Synchronization issues. Random errors. And most importantly, no decent way to debug any of it.
 
