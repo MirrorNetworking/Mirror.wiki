@@ -29,7 +29,9 @@ Okay so, why did Notch chose Java instead of C++ and TCP instead of UDP, given t
 
 Well, obviously because Notch is an idiot and knows nothing about game development.
 
-But wait, something doesn't add up. Every kid on the planet plays Minecraft and right now there are thousands of people who are having a blast trying to build shelters, survive against zombies, making new friends and occasionally falling in love. Oh, and Notch is a billionaire now.
+But wait, something doesn't add up. Every kid on the planet plays Minecraft and right now there are thousands of people who are having a blast building shelters, surviving zombies at night, making friends and occasionally falling in love.
+
+Oh, and Notch is a billionaire now.
 
 All the evidence points us to that fact that back in 2011, Notch knew something that others didn't.
 
