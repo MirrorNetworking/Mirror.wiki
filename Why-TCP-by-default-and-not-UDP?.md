@@ -13,7 +13,9 @@ Now instead of having yet another technical UDP vs. TCP discussion, let's take a
 ### That Game again
 Back in 2011, some guy named Markus Persson (aka Notch) created arguably the biggest multiplayer game of all time. The game is called Minecraft.
 
-Minecraft uses TCP, but why is that? Nobody knows, except Markus Persson. But we can make an educated guess.
+Minecraft uses TCP, but why is that? Nobody knows, except Markus Persson.
+
+But we can make an educated guess.
 
 ### On Java vs. C++
 But wait, let's go back a bit further. Minecraft was written in Java, which is outrageous given that back in 2011 every game developer used to swear by C++. Here are the major differences between C++ and Java:
