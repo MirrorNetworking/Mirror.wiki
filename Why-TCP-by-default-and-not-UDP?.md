@@ -32,13 +32,16 @@ All the evidence points us to that fact that back in 2011, Notch knew something 
 
 ### The Riddle
 The big secret to the riddle is the question about optimization.
+
 Notch never optimized for performance.
+
 Notch optimized for probability of success.
 
 And it worked. Nobody would care about Minecraft if it ran at twice the framerate and half the latency without ever seeing the light of day.
 
 ### So?
 Making indie games is freaking hard.
+
 Making multiplayer indie games borders on insanity.
 
 We want to release our games. That's why we use TCP.
