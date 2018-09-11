@@ -44,7 +44,7 @@ Notch optimized for probability of success. That's why he chose Java and TCP.
 
 And it worked. What good would it be if Minecraft ran at twice the framerate and half the latency without ever seeing the light of day?
 
-### So?
+### Summary
 Making indie games is freaking hard.
 
 Making multiplayer indie games borders on insanity.
