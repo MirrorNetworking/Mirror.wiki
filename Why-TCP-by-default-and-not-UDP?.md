@@ -50,7 +50,13 @@ UNET used UDP and avoided garbage collection at all costs.
 
 What sounds good in theory, was terrible in practice. We spent about half our work hours from 2015 to 2018 dealing with UNET bugs. There was packet loss. Highly complex code due to GC avoidance. Synchronization issues. Random errors. And most importantly, no decent way to debug any of it.
 
-If a monster didn't spawn on a client, we wouldn't know what caused it. Was the packet dropped by UDP? Was it a bug in the highly complex UNET source code? Was the reliable layer on top of UDP not working as intended? Was the reliable layer actually fully reliable?
+If a monster didn't spawn on a client, we wouldn't know what caused it.
+* Was the packet dropped by UDP?
+* Was it a bug in the highly complex UNET source code?
+* Was the reliable layer on top of UDP not working as intended?
+* Was the reliable layer actually fully reliable?
+* Did we use the right networking config for the host that we tested it on?
+* Or was it a bug in our own project?
 
 After 3 years in UDP hell, we realized what Notch had realized a long time ago: if we ever wanted to finish our games, we would need a networking layer that just works.
 
