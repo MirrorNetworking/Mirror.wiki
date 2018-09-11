@@ -1,5 +1,6 @@
 ### The same old Discussion
 It's the year 2018 and every game developer swears by UDP. Yet we chose TCP as default for Mirror. Why is that?
+
 _Note: you can use UDP too if you modify Mirror.Transport.layer_
 
 ### UDP vs. TCP, the technical aspects
