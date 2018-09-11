@@ -38,9 +38,9 @@ All the evidence points us to the fact that back in 2011, Notch knew something t
 ### The Riddle
 The big secret behind the riddle is the question about optimization.
 
-Notch never optimized for performance.
+Notch never optimized for performance. That's why he didn't care about C++ or UDP.
 
-Notch optimized for probability of success.
+Notch optimized for probability of success. That's why he chose Java and TCP.
 
 And it worked. Nobody would care about Minecraft if it ran at twice the framerate and half the latency without ever seeing the light of day.
 
