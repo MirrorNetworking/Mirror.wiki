@@ -1,22 +1,27 @@
+### The same old Discussion
 It's the year 2018 and every game developer swears by UDP. Yet we chose TCP as default for Mirror. Why is that?
 _Note: you can use UDP too if you modify Mirror.Transport.layer_
 
+### UDP vs. TCP, the technical aspects
 First of all, a quick word about the major differences between UDP and TCP.
 * UDP has lower latency and is unreliable by default and hard to use correctly
 * TCP has higher latency and is reliable by default and easy to use
 
 Now instead of having yet another technical UDP vs. TCP discussion, let's take a look at a real world example to see why chose TCP over UDP.
 
+### That Game again
 Back in 2011, some guy named Markus Persson (aka Notch) created arguably the biggest multiplayer game of all time. The game is called Minecraft.
 
 Minecraft uses TCP, but why is that? Nobody knows, except Markus Persson. But we can make an educated guess.
 
+### On Java vs. C++
 But wait, let's go back a bit further. Minecraft was written in Java, which is outrageous given that back in 2011 every game developer used to swear by C++. Here are the major differences between C++ and Java:
 * C++ has a lower footprint, it's faster and it's hard to use correctly
 * Java is slow, uses ungodly amounts of memory and is easy to use
 
 That discussion sounds oddly familiar. Speed vs. ease of use, just like UDP vs. TCP.
 
+### Why?
 Okay so, why did Notch choose Java instead of C++ and TCP instead of UDP, given that they are both so much slower than their counter parts?
 
 Well, obviously because Notch is an idiot and knows nothing about game development.
@@ -25,12 +30,14 @@ But wait, something doesn't add up. Every kid on the planet plays Minecraft and 
 
 All the evidence points us to that fact that back in 2011, Notch knew something that others didn't.
 
+### The Riddle
 The big secret to the riddle is the question about optimization.
 Notch never optimized for performance.
 Notch optimized for probability of success.
 
-And it worked. Nobody would give a shit about Minecraft if it ran at twice the framerate and half the latency without ever seeing the light of day.
+And it worked. Nobody would care about Minecraft if it ran at twice the framerate and half the latency without ever seeing the light of day.
 
+### So?
 Making indie games is freaking hard.
 Making multiplayer indie games borders on insanity.
 
