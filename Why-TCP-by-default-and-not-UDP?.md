@@ -49,5 +49,4 @@ Making indie games is freaking hard.
 
 Making multiplayer indie games borders on insanity.
 
-
-We want to release our games. That's why we use TCP.
+We optimize for probability of success. That's why we use Unity and that's why we use TCP.
