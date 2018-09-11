@@ -64,4 +64,4 @@ That's why we made Telepathy and Mirror. **Life is short. We just need the damn 
 
 If you still want UDP, feel free to use it. But be ready to spend a lot of your time dealing with UDP.
 
-And if you think that you can add a reliable layer on top of UDP, then be prepared to write a whole lot of code.
+And if you think that you can add a reliable layer on top of UDP, then be prepared for several months of hell.
