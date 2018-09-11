@@ -33,7 +33,7 @@ But wait, something doesn't add up. Every kid on the planet plays Minecraft and 
 
 Oh, and Notch is a billionaire now.
 
-All the evidence points us to that fact that back in 2011, Notch knew something that others didn't.
+All the evidence points us to the fact that back in 2011, Notch knew something that others didn't.
 
 ### The Riddle
 The big secret to the riddle is the question about optimization.
