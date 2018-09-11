@@ -42,7 +42,7 @@ Notch never optimized for performance. That's why he didn't care about C++ or UD
 
 Notch optimized for probability of success. That's why he chose Java and TCP.
 
-And it worked. Nobody would care about Minecraft if it ran at twice the framerate and half the latency without ever seeing the light of day.
+And it worked. What good would it be if Minecraft ran at twice the framerate and half the latency without ever seeing the light of day?
 
 ### So?
 Making indie games is freaking hard.
