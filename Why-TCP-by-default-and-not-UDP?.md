@@ -45,8 +45,15 @@ Notch optimized for probability of success. That's why he chose Java and TCP.
 And it worked. What good would it be if Minecraft ran at twice the framerate and half the latency without ever seeing the light of day?
 
 ### Summary
-Making indie games is freaking hard.
+Back in 2015 when we started uMMORPG and Cubica, we originally used Unity's built in Networking system aka UNET.
+UNET used UDP and avoided garbage collection by all costs.
 
-Making multiplayer indie games borders on insanity.
+What sounds good in theory, was terrible in practice. We spent about half our work hours from 2015 to 2018 dealing with UNET bugs. There was packet loss. Highly complex code due to GC avoidance. Synchronization issues. Random errors. And most importantly, no decent way to debug any of it.
 
-We optimize for probability of success. That's why we use Unity and that's why we use TCP.
+If a monster didn't spawn on a client, we wouldn't know what caused it. Was the packet dropped by UDP? Was it a bug in the highly complex UNET source code? Was the reliable layer on top of UDP not working as intended? Was the reliable layer actually fully reliable?
+
+After 3 years in UDP hell, we realized what Notch had realized a long time ago: if we ever wanted to finish our games, we would need a networking layer that just works.
+
+That's why we made Telepathy and Mirror.
+
+Life is short and we need the damn thing to work.
