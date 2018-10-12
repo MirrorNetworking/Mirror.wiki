@@ -18,5 +18,5 @@ That said, there are some important differences between Mirror and HLAPI you sho
 * [Channels](Channel)
 
 ## Bugs fixed
-* [Nondeterministic SceneID](https://github.com/vis2k/Mirror/commit/dbb11d863f8e2d642bc18aa02fd91a4374d060b2)
+* [Wrong spawn message](https://github.com/vis2k/Mirror/commit/dbb11d863f8e2d642bc18aa02fd91a4374d060b2)
 * [Reset scene objects](Reset-Scene-Object-on-reconnect)
