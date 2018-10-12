@@ -3,7 +3,7 @@ Mirror is a fork of HLAPI.  Most of the documentation from HLAPI works for Mirro
 That said, there are some important differences between Mirror and HLAPI you should be aware of:
 
 ## New features
-* [Clock Synchronization](NetworkTime)
+* [Clock Synchronization](Clock-Synchronization)
 * [Bandwidth](Bandwidth)
 * [Increased synvar limit](Syncvar-limit)
 
