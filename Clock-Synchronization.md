@@ -2,7 +2,7 @@ For many algorithms you need the clock to be synchronized between the client and
 Mirror does that automatically for you.
 
 To get the current time use this code:
-```
+```c#
 double now = NetworkTime.time;
 ```
 
@@ -15,23 +15,23 @@ Note the time is a double and should never be casted to a float.  Casting this d
 
 Mirror will also calculate the RTT time as seen by the application:
 
-```
+```c#
 double rtt = NetworkTime.rtt;
 ```
 
 You can measure accuracy. 
-```
+```c#
 double time_standard_deviation = NetworkTime.timeSd;
 ```
 for example,  if this returns 0.2,  it means the time measurements swing up and down roughly 0.2 s 
 
 Network hickups are compensated against by smoothing out the values using EMA.  
 You can configure how often you want the the ping to be sent:
-```
+```c#
 NetworkManager.singleton.client.pingFrequency = 2.0f;
 ```
 
 You can also configure how many ping results are used in the calculation:
-```
+```c#
 NetworkManager.singleton.client.pingWindowSize = 10;
 ```
