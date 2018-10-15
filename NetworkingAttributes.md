@@ -1,10 +1,10 @@
 NetworkingAttributes are custom attributes that can be added to member functions of [NetworkBehaviour](NetworkBehaviour) scripts, to make them run on either clients or server.
 
 ### Client/Server attributes
-* ```[Server]``` means don't allow a client to call that method (throws a warning or an error when called on a client)
-* ```[ServerCallback]``` means don't allow a client to call that method (throws no warning). Use this for Unity gameloop methods like Start or Update, when they should only be called on the server
+These attributes can be used for Unity gameloop methods like Start or Update, as well as other implemented methods.
+
+* ```[Server]``` means don't allow a client to call that method (throws a warning or an error when called on a client).
 * ```[Client]``` means don't allow a server to call that method (throws a warning or an error when called on the server).
-* ```[ClientCallback]``` means don't allow a server to call that method (throws no warning). Use this for Unity gameloop methods like Start or Update, when they should only be called on the client.
 
 **Code example from [Pong](Pong) (Ball.cs)**
 ```C#
