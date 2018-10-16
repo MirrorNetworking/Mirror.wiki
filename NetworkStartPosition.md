@@ -1,0 +1,1 @@
+Adding these components to a gameobject will automatically register/unregister their gameobjects transform at the [NetworkManager](NetworkManager) as spawning positions.
