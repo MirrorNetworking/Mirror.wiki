@@ -11,10 +11,12 @@ Furthermore every player needs a racket to play with. Each player who joins the 
 ![NetworkManagerSettings](https://i.imgur.com/myGaHm3.jpg)
 
 ## Player start position
-The main scene contains 2 gameobjects with only a [NetworkStartPosition](NetworkStartPosition) component (RacketSpawnLeft, RacketSpawnRight). These transforms will be automatically registered by the [NetworkManager](NetworkManager) as spawning positions.
+The main scene contains 2 gameobjects with only a [NetworkStartPosition](NetworkStartPosition) component (gameobjects RacketSpawnLeft, RacketSpawnRight in the scene). These transforms will be automatically registered by the [NetworkManager](NetworkManager) as spawning positions.
+
+![NetworkStartPositions](https://i.imgur.com/BwgPch8.jpg)
 
 ## Setting up the network 
-A very convenient component for establish/testing connections is the [NetworkManagerHUD](NetworkManagerHUD). It provides basic functionality for start a game as LAN client, LAN server or host (LAN client and server at the same time). It requires the [NetworkManager](NetworkManger) component.
+A very convenient component for establish/testing connections is the [NetworkManagerHUD](NetworkManagerHUD). It provides basic functionality for start a game as LAN client, LAN server or host (LAN client and LAN server at the same time). It requires the [NetworkManager](NetworkManager) component.
 
 ## The ball of Pong
 The ball is the main focus of Pong, as this is the object needed to score points. Its [NetworkIdentity](NetworkIdentity) component has neither **Server Only** nor **Local Player Authority** checked, as it's moved by the server physics engine and can be influenced by the players. As with the _PlayerObject_ the position is synchronized via [NetworkTransform](NetworkTransform). When having multiple scenes, the ball can be spawned by the 
