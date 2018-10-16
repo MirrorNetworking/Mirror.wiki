@@ -2,7 +2,7 @@
 Mirror uses **NetworkHash128** for Asset Ids. Every prefab with a NetworkIdentity component has an Asset Id, which is simply Unity's **AssetDatabase.AssetPathToGUID** converted to 16 bytes. Mirror needs that to know which prefabs to spawn.
 
 ## Scene Ids:
-Mirror uses **uint** for Scene Ids. Every GameObject with a NetworkIdentity in the scene (hierarchy) is assigned a scene id in **OnPostProcessScene**. Mirro needs that to distinguish scene objects from each other, because Unity has no unique id for different GameObjects in the scene.
+Mirror uses **uint** for Scene Ids. Every GameObject with a NetworkIdentity in the scene (hierarchy) is assigned a scene id in **OnPostProcessScene**. Mirror needs that to distinguish scene objects from each other, because Unity has no unique id for different GameObjects in the scene.
 
 ## Network Instance Ids (aka NetIds):
 Mirror uses **NetworkInstanceId** for NetIds. Every NetworkIdentity is assigned a NetId in NetworkIdentity.**OnStartServer**, or after spawning it. Mirror needs it to distinguish scene objects, even after being spawned.
