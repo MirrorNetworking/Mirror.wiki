@@ -18,6 +18,8 @@ The main scene contains 2 gameobjects with only a [NetworkStartPosition](Network
 ## Setting up the network 
 A very convenient component for establish/testing connections is the [NetworkManagerHUD](NetworkManagerHUD). It provides basic functionality for start a game as LAN client, LAN server or host (LAN client and LAN server at the same time). It requires the [NetworkManager](NetworkManager) component.
 
+![NetworkManagerHUD](https://i.imgur.com/1YK9WWH.jpg)
+
 ## The ball of Pong
 The ball is the main focus of Pong, as this is the object needed to score points. Its [NetworkIdentity](NetworkIdentity) component has neither **Server Only** nor **Local Player Authority** checked, as it's moved by the server physics engine and can be influenced by the players. As with the _PlayerObject_ the position is synchronized via [NetworkTransform](NetworkTransform). When having multiple scenes, the ball can be spawned by the 
 [NetworkManager](NetworkManger), but to keep this sample simple, it's placed directly within the main scene.
