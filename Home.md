@@ -30,4 +30,4 @@ That said, there are some important differences between Mirror and HLAPI you sho
 * [Pong](Pong)
 
 ## Mirror Concepts
-* SceneId, NetworkId, AssetId
+* AssetId, SceneId, NetId, ConnectionId
