@@ -4,4 +4,6 @@ The NetworkIdentity component is used to make a gameobject part of the network a
 
 **Local Player Authority**: A gameobject where this checkbox is checked, will give the player gameobject (or also called _PlayerObject_) authority over it. This means the authority owner (client or _PlayerObject_) can control this gameobject e.g. for movement.
 
+If none of these options is checked, the server will have authority over the object. Changes made by clients (e.g. moving the object) are not allowed and will not be synchronized.
+
 ![NetworkIdentity](https://i.imgur.com/HwQKbO3.jpg)
