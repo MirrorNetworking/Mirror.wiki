@@ -28,10 +28,10 @@ for example,  if this returns 0.2,  it means the time measurements swing up and 
 Network hickups are compensated against by smoothing out the values using EMA.  
 You can configure how often you want the the ping to be sent:
 ```c#
-NetworkManager.singleton.client.pingFrequency = 2.0f;
+NetworkTime.PingFrequency = 2.0f;
 ```
 
 You can also configure how many ping results are used in the calculation:
 ```c#
-NetworkManager.singleton.client.pingWindowSize = 10;
+NetworkTime.PingWindowSize = 10;
 ```
