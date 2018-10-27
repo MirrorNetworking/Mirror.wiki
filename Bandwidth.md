@@ -8,4 +8,4 @@ HLAPI SyncLists sent a message for every change immediately.   They did not resp
 
 In Mirror SyncList were redesigned.  The lists queue up their changes,  and the changes are sent as part of the syncvar synchronization.  If you add 10 items,  then only 1 message is sent with all changes according to the next SyncInterval.
 
-## Benchmarks
+Benchmarks soon
