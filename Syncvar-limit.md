@@ -1,0 +1,1 @@
+We raised the limit from 32 syncvars to 64 syncvars per NetworkBehavior.
