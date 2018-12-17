@@ -1,4 +1,7 @@
-**Occam's Razor - if in doubt, use the most simple solution.**
+## General Philosophy
+**KISS / Occam's Razor** - always use the most simple solution.
+
+**No Premature Optimizations** - MMOs need to run for weeks without issues or exploits. If you want your code to run 1% faster, buy a better CPU :)
 
 ## Parentheses
 Always use {} even for one line ifs.
