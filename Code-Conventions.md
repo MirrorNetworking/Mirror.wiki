@@ -14,4 +14,4 @@ If the variable needs a comment the name needs to be changed. For example,
 use
 `message = ...` without a comment instead
 
-Avoid 'var' where possible. My text editor doesn't show me the type, it needs to be obvious.
+Please Avoid **var** where possible. My text editor doesn't show me the type, it needs to be obvious. And having two different ways to do the same thing only creates unnecessary complexity and confusion.
