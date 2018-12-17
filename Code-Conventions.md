@@ -4,7 +4,7 @@
 **No Premature Optimizations** - MMOs need to run for weeks without issues or exploits. If you want your code to run 1% faster, spend $100 on a better CPU.
 
 ## Parentheses
-Always use {} even for one line ifs.
+Always use {} even for one line ifs. HLAPI did this everywhere, and there is value in not accidentally missing a line in an if statement because there were no parentheses. 
 
 ## Variable naming
 'NetworkIdentity identity', not 'NetworkIdentity uv' or similar
