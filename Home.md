@@ -1,1 +1,1 @@
-Mirror documentation has moved [here](https://vis2k.github.io/Mirror/)
+# Mirror documentation has moved [here](https://vis2k.github.io/Mirror/)
