@@ -1,1 +1,1 @@
-# Mirror documentation has moved [here](https://mirror-networking.com/xmldocs/)
+# Mirror documentation has moved [here](https://mirror-networking.com/docs/)
