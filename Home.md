@@ -1,1 +1,1 @@
-# Mirror documentation has moved [here](https://mirror-networking.com/docs/)
+# [Mirror Documentation](https://mirror-networking.gitbook.io/)
